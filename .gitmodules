@@ -22,3 +22,27 @@
 [submodule "packages/decomp-project-image"]
 	path = packages/decomp-project-image
 	url = https://github.com/open-empires/decomp-project-image
+[submodule "packages/jive-abstract-agentic-workforce"]
+	path = packages/jive-abstract-agentic-workforce
+	url = https://github.com/jive-sh/jive-abstract-agentic-workforce
+[submodule "packages/jive-abstract-organization"]
+	path = packages/jive-abstract-organization
+	url = https://github.com/jive-sh/jive-abstract-organization
+[submodule "packages/jive-abstract-agentic-workflow"]
+	path = packages/jive-abstract-agentic-workflow
+	url = https://github.com/jive-sh/jive-abstract-agentic-workflow
+[submodule "packages/jive-agentic-match-a-function"]
+	path = packages/jive-agentic-match-a-function
+	url = https://github.com/open-empires/jive-agentic-match-a-function
+[submodule "packages/jive-agentic-decomp-workforce"]
+	path = packages/jive-agentic-decomp-workforce
+	url = https://github.com/open-empires/jive-agentic-decomp-workforce
+[submodule "packages/open-empires-organization"]
+	path = packages/open-empires-organization
+	url = https://github.com/open-empires/open-empires-organization
+[submodule "packages/jive-agentic-decompile-game"]
+	path = packages/jive-agentic-decompile-game
+	url = https://github.com/open-empires/jive-agentic-decompile-game
+[submodule "packages/open-empires-interfaces"]
+	path = packages/open-empires-interfaces
+	url = https://github.com/open-empires/open-empires-interfaces
