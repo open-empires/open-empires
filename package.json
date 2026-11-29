@@ -11,11 +11,16 @@
     "packages/jive-agentic-behave",
     "packages/jive-agentic-build-for-the-browser",
     "packages/jive-agentic-byte-coverage",
+    "packages/jive-agentic-compiler-host",
     "packages/jive-agentic-decompile",
     "packages/jive-agentic-decompile-game",
+    "packages/jive-agentic-design-review",
     "packages/jive-agentic-discovery",
     "packages/jive-agentic-fit-the-source",
+    "packages/jive-agentic-fix-browser-stop",
     "packages/jive-agentic-match-a-function",
+    "packages/jive-agentic-provide-windows-call",
+    "packages/jive-agentic-windows-calls",
     "packages/open-empires-interfaces",
     "packages/open-empires-organization"
   ]

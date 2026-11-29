@@ -64,3 +64,18 @@
 [submodule "packages/jive-agentic-build-for-the-browser"]
 	path = packages/jive-agentic-build-for-the-browser
 	url = https://github.com/open-empires/jive-agentic-build-for-the-browser
+[submodule "packages/jive-agentic-provide-windows-call"]
+	path = packages/jive-agentic-provide-windows-call
+	url = https://github.com/open-empires/jive-agentic-provide-windows-call
+[submodule "packages/jive-agentic-windows-calls"]
+	path = packages/jive-agentic-windows-calls
+	url = https://github.com/open-empires/jive-agentic-windows-calls
+[submodule "packages/jive-agentic-fix-browser-stop"]
+	path = packages/jive-agentic-fix-browser-stop
+	url = https://github.com/open-empires/jive-agentic-fix-browser-stop
+[submodule "packages/jive-agentic-compiler-host"]
+	path = packages/jive-agentic-compiler-host
+	url = https://github.com/open-empires/jive-agentic-compiler-host
+[submodule "packages/jive-agentic-design-review"]
+	path = packages/jive-agentic-design-review
+	url = https://github.com/open-empires/jive-agentic-design-review
