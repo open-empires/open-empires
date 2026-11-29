@@ -106,3 +106,24 @@
 [submodule "packages/jive-agentic-convert-for-browser"]
 	path = packages/jive-agentic-convert-for-browser
 	url = https://github.com/open-empires/jive-agentic-convert-for-browser
+[submodule "packages/jive-agentic-browser-run"]
+	path = packages/jive-agentic-browser-run
+	url = https://github.com/open-empires/jive-agentic-browser-run
+[submodule "packages/jive-agentic-build-and-link"]
+	path = packages/jive-agentic-build-and-link
+	url = https://github.com/open-empires/jive-agentic-build-and-link
+[submodule "packages/jive-agentic-composition-proof"]
+	path = packages/jive-agentic-composition-proof
+	url = https://github.com/open-empires/jive-agentic-composition-proof
+[submodule "packages/jive-agentic-conversion-check"]
+	path = packages/jive-agentic-conversion-check
+	url = https://github.com/open-empires/jive-agentic-conversion-check
+[submodule "packages/jive-agentic-full-byte-check"]
+	path = packages/jive-agentic-full-byte-check
+	url = https://github.com/open-empires/jive-agentic-full-byte-check
+[submodule "packages/jive-agentic-recheck-replacements"]
+	path = packages/jive-agentic-recheck-replacements
+	url = https://github.com/open-empires/jive-agentic-recheck-replacements
+[submodule "packages/jive-agentic-repair-names"]
+	path = packages/jive-agentic-repair-names
+	url = https://github.com/open-empires/jive-agentic-repair-names
