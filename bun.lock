@@ -90,6 +90,25 @@
         "open-empires-interfaces": "workspace:*",
       },
     },
+    "packages/jive-agentic-browser-replacements": {
+      "name": "jive-agentic-browser-replacements",
+      "version": "0.1.0",
+      "devDependencies": {
+        "@effect/platform-bun": "^4.1.7",
+        "@jive-sh/workflow-platform": "1.4.0",
+        "@types/bun": "^1.4.5",
+        "convex": "^1.51.0",
+        "effect": "4.1.7",
+        "jive-abstract-agentic-workflow": "workspace:*",
+        "open-empires-interfaces": "workspace:*",
+        "typescript": "^5.9.3",
+      },
+      "peerDependencies": {
+        "@jive-sh/workflow-platform": "^1.4.0",
+        "effect": "^4.1.7",
+        "open-empires-interfaces": "workspace:*",
+      },
+    },
     "packages/jive-agentic-build-for-the-browser": {
       "name": "jive-agentic-build-for-the-browser",
       "version": "0.1.0",
@@ -111,6 +130,25 @@
     },
     "packages/jive-agentic-byte-coverage": {
       "name": "jive-agentic-byte-coverage",
+      "version": "0.1.0",
+      "devDependencies": {
+        "@effect/platform-bun": "^4.1.7",
+        "@jive-sh/workflow-platform": "1.4.0",
+        "@types/bun": "^1.4.5",
+        "convex": "^1.51.0",
+        "effect": "4.1.7",
+        "jive-abstract-agentic-workflow": "workspace:*",
+        "open-empires-interfaces": "workspace:*",
+        "typescript": "^5.9.3",
+      },
+      "peerDependencies": {
+        "@jive-sh/workflow-platform": "^1.4.0",
+        "effect": "^4.1.7",
+        "open-empires-interfaces": "workspace:*",
+      },
+    },
+    "packages/jive-agentic-closability": {
+      "name": "jive-agentic-closability",
       "version": "0.1.0",
       "devDependencies": {
         "@effect/platform-bun": "^4.1.7",
@@ -157,14 +195,19 @@
         "effect": "4.1.7",
         "jive-abstract-agentic-workforce": "workspace:*",
         "jive-agentic-behave": "workspace:*",
+        "jive-agentic-browser-replacements": "workspace:*",
         "jive-agentic-build-for-the-browser": "workspace:*",
         "jive-agentic-decompile": "workspace:*",
         "jive-agentic-decompile-game": "workspace:*",
         "jive-agentic-discovery": "workspace:*",
         "jive-agentic-fit-the-source": "workspace:*",
         "jive-agentic-fix-browser-stop": "workspace:*",
+        "jive-agentic-fresh-clone-check": "workspace:*",
+        "jive-agentic-install-inputs": "workspace:*",
         "jive-agentic-match-a-function": "workspace:*",
         "jive-agentic-provide-windows-call": "workspace:*",
+        "jive-agentic-publish-inputs": "workspace:*",
+        "jive-agentic-request-checks": "workspace:*",
         "jive-agentic-windows-calls": "workspace:*",
         "open-empires-interfaces": "workspace:*",
         "typescript": "5.9.3",
@@ -266,6 +309,27 @@
         "convex": "^1.51.0",
         "effect": "4.1.7",
         "jive-abstract-agentic-workflow": "workspace:*",
+        "jive-agentic-browser-replacements": "workspace:*",
+        "open-empires-interfaces": "workspace:*",
+        "typescript": "^5.9.3",
+      },
+      "peerDependencies": {
+        "@jive-sh/workflow-platform": "^1.4.0",
+        "effect": "^4.1.7",
+        "jive-agentic-browser-replacements": "workspace:*",
+        "open-empires-interfaces": "workspace:*",
+      },
+    },
+    "packages/jive-agentic-fix-browser-stop": {
+      "name": "jive-agentic-fix-browser-stop",
+      "version": "0.1.0",
+      "devDependencies": {
+        "@effect/platform-bun": "^4.1.7",
+        "@jive-sh/workflow-platform": "1.4.0",
+        "@types/bun": "^1.4.5",
+        "convex": "^1.51.0",
+        "effect": "4.1.7",
+        "jive-abstract-agentic-workflow": "workspace:*",
         "open-empires-interfaces": "workspace:*",
         "typescript": "^5.9.3",
       },
@@ -275,8 +339,46 @@
         "open-empires-interfaces": "workspace:*",
       },
     },
-    "packages/jive-agentic-fix-browser-stop": {
-      "name": "jive-agentic-fix-browser-stop",
+    "packages/jive-agentic-fresh-clone-check": {
+      "name": "jive-agentic-fresh-clone-check",
+      "version": "0.1.0",
+      "devDependencies": {
+        "@effect/platform-bun": "^4.1.7",
+        "@jive-sh/workflow-platform": "1.4.0",
+        "@types/bun": "^1.4.5",
+        "convex": "^1.51.0",
+        "effect": "4.1.7",
+        "jive-abstract-agentic-workflow": "workspace:*",
+        "open-empires-interfaces": "workspace:*",
+        "typescript": "^5.9.3",
+      },
+      "peerDependencies": {
+        "@jive-sh/workflow-platform": "^1.4.0",
+        "effect": "^4.1.7",
+        "open-empires-interfaces": "workspace:*",
+      },
+    },
+    "packages/jive-agentic-hand-written-evidence": {
+      "name": "jive-agentic-hand-written-evidence",
+      "version": "0.1.0",
+      "devDependencies": {
+        "@effect/platform-bun": "^4.1.7",
+        "@jive-sh/workflow-platform": "1.4.0",
+        "@types/bun": "^1.4.5",
+        "convex": "^1.51.0",
+        "effect": "4.1.7",
+        "jive-abstract-agentic-workflow": "workspace:*",
+        "open-empires-interfaces": "workspace:*",
+        "typescript": "^5.9.3",
+      },
+      "peerDependencies": {
+        "@jive-sh/workflow-platform": "^1.4.0",
+        "effect": "^4.1.7",
+        "open-empires-interfaces": "workspace:*",
+      },
+    },
+    "packages/jive-agentic-install-inputs": {
+      "name": "jive-agentic-install-inputs",
       "version": "0.1.0",
       "devDependencies": {
         "@effect/platform-bun": "^4.1.7",
@@ -323,6 +425,63 @@
     },
     "packages/jive-agentic-provide-windows-call": {
       "name": "jive-agentic-provide-windows-call",
+      "version": "0.1.0",
+      "devDependencies": {
+        "@effect/platform-bun": "^4.1.7",
+        "@jive-sh/workflow-platform": "1.4.0",
+        "@types/bun": "^1.4.5",
+        "convex": "^1.51.0",
+        "effect": "4.1.7",
+        "jive-abstract-agentic-workflow": "workspace:*",
+        "open-empires-interfaces": "workspace:*",
+        "typescript": "^5.9.3",
+      },
+      "peerDependencies": {
+        "@jive-sh/workflow-platform": "^1.4.0",
+        "effect": "^4.1.7",
+        "open-empires-interfaces": "workspace:*",
+      },
+    },
+    "packages/jive-agentic-publish-inputs": {
+      "name": "jive-agentic-publish-inputs",
+      "version": "0.1.0",
+      "devDependencies": {
+        "@effect/platform-bun": "^4.1.7",
+        "@jive-sh/workflow-platform": "1.4.0",
+        "@types/bun": "^1.4.5",
+        "convex": "^1.51.0",
+        "effect": "4.1.7",
+        "jive-abstract-agentic-workflow": "workspace:*",
+        "open-empires-interfaces": "workspace:*",
+        "typescript": "^5.9.3",
+      },
+      "peerDependencies": {
+        "@jive-sh/workflow-platform": "^1.4.0",
+        "effect": "^4.1.7",
+        "open-empires-interfaces": "workspace:*",
+      },
+    },
+    "packages/jive-agentic-request-checks": {
+      "name": "jive-agentic-request-checks",
+      "version": "0.1.0",
+      "devDependencies": {
+        "@effect/platform-bun": "^4.1.7",
+        "@jive-sh/workflow-platform": "1.4.0",
+        "@types/bun": "^1.4.5",
+        "convex": "^1.51.0",
+        "effect": "4.1.7",
+        "jive-abstract-agentic-workflow": "workspace:*",
+        "open-empires-interfaces": "workspace:*",
+        "typescript": "^5.9.3",
+      },
+      "peerDependencies": {
+        "@jive-sh/workflow-platform": "^1.4.0",
+        "effect": "^4.1.7",
+        "open-empires-interfaces": "workspace:*",
+      },
+    },
+    "packages/jive-agentic-verification-sources": {
+      "name": "jive-agentic-verification-sources",
       "version": "0.1.0",
       "devDependencies": {
         "@effect/platform-bun": "^4.1.7",
@@ -387,14 +546,19 @@
         "jive-abstract-agentic-workforce": "workspace:*",
         "jive-abstract-organization": "workspace:*",
         "jive-agentic-behave": "workspace:*",
+        "jive-agentic-browser-replacements": "workspace:*",
         "jive-agentic-build-for-the-browser": "workspace:*",
         "jive-agentic-decomp-workforce": "workspace:*",
         "jive-agentic-decompile": "workspace:*",
         "jive-agentic-discovery": "workspace:*",
         "jive-agentic-fit-the-source": "workspace:*",
         "jive-agentic-fix-browser-stop": "workspace:*",
+        "jive-agentic-fresh-clone-check": "workspace:*",
+        "jive-agentic-install-inputs": "workspace:*",
         "jive-agentic-match-a-function": "workspace:*",
         "jive-agentic-provide-windows-call": "workspace:*",
+        "jive-agentic-publish-inputs": "workspace:*",
+        "jive-agentic-request-checks": "workspace:*",
         "open-empires-interfaces": "workspace:*",
         "typescript": "5.9.3",
       },
@@ -637,9 +801,13 @@
 
     "jive-agentic-behave": ["jive-agentic-behave@workspace:packages/jive-agentic-behave"],
 
+    "jive-agentic-browser-replacements": ["jive-agentic-browser-replacements@workspace:packages/jive-agentic-browser-replacements"],
+
     "jive-agentic-build-for-the-browser": ["jive-agentic-build-for-the-browser@workspace:packages/jive-agentic-build-for-the-browser"],
 
     "jive-agentic-byte-coverage": ["jive-agentic-byte-coverage@workspace:packages/jive-agentic-byte-coverage"],
+
+    "jive-agentic-closability": ["jive-agentic-closability@workspace:packages/jive-agentic-closability"],
 
     "jive-agentic-compiler-host": ["jive-agentic-compiler-host@workspace:packages/jive-agentic-compiler-host"],
 
@@ -657,9 +825,21 @@
 
     "jive-agentic-fix-browser-stop": ["jive-agentic-fix-browser-stop@workspace:packages/jive-agentic-fix-browser-stop"],
 
+    "jive-agentic-fresh-clone-check": ["jive-agentic-fresh-clone-check@workspace:packages/jive-agentic-fresh-clone-check"],
+
+    "jive-agentic-hand-written-evidence": ["jive-agentic-hand-written-evidence@workspace:packages/jive-agentic-hand-written-evidence"],
+
+    "jive-agentic-install-inputs": ["jive-agentic-install-inputs@workspace:packages/jive-agentic-install-inputs"],
+
     "jive-agentic-match-a-function": ["jive-agentic-match-a-function@workspace:packages/jive-agentic-match-a-function"],
 
     "jive-agentic-provide-windows-call": ["jive-agentic-provide-windows-call@workspace:packages/jive-agentic-provide-windows-call"],
+
+    "jive-agentic-publish-inputs": ["jive-agentic-publish-inputs@workspace:packages/jive-agentic-publish-inputs"],
+
+    "jive-agentic-request-checks": ["jive-agentic-request-checks@workspace:packages/jive-agentic-request-checks"],
+
+    "jive-agentic-verification-sources": ["jive-agentic-verification-sources@workspace:packages/jive-agentic-verification-sources"],
 
     "jive-agentic-windows-calls": ["jive-agentic-windows-calls@workspace:packages/jive-agentic-windows-calls"],
 

@@ -79,3 +79,27 @@
 [submodule "packages/jive-agentic-design-review"]
 	path = packages/jive-agentic-design-review
 	url = https://github.com/open-empires/jive-agentic-design-review
+[submodule "packages/jive-agentic-closability"]
+	path = packages/jive-agentic-closability
+	url = https://github.com/open-empires/jive-agentic-closability
+[submodule "packages/jive-agentic-hand-written-evidence"]
+	path = packages/jive-agentic-hand-written-evidence
+	url = https://github.com/open-empires/jive-agentic-hand-written-evidence
+[submodule "packages/jive-agentic-verification-sources"]
+	path = packages/jive-agentic-verification-sources
+	url = https://github.com/open-empires/jive-agentic-verification-sources
+[submodule "packages/jive-agentic-browser-replacements"]
+	path = packages/jive-agentic-browser-replacements
+	url = https://github.com/open-empires/jive-agentic-browser-replacements
+[submodule "packages/jive-agentic-install-inputs"]
+	path = packages/jive-agentic-install-inputs
+	url = https://github.com/open-empires/jive-agentic-install-inputs
+[submodule "packages/jive-agentic-publish-inputs"]
+	path = packages/jive-agentic-publish-inputs
+	url = https://github.com/open-empires/jive-agentic-publish-inputs
+[submodule "packages/jive-agentic-request-checks"]
+	path = packages/jive-agentic-request-checks
+	url = https://github.com/open-empires/jive-agentic-request-checks
+[submodule "packages/jive-agentic-fresh-clone-check"]
+	path = packages/jive-agentic-fresh-clone-check
+	url = https://github.com/open-empires/jive-agentic-fresh-clone-check
