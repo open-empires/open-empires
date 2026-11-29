@@ -705,7 +705,7 @@
       "dependencies": {
         "@anthropic-ai/claude-agent-sdk": "0.3.316",
         "@effect/platform-bun": "4.1.7",
-        "@jive-sh/workflow-platform": "^1.4.1",
+        "@jive-sh/workflow-platform": "^1.4.2",
         "bpmn-js": "18.33.1",
         "bpmn-moddle": "10.3.1",
         "convex": "1.51.0",
@@ -1209,7 +1209,7 @@
 
     "open-empires-interfaces/jive-abstract-library": ["jive-abstract-library@0.16.0", "", { "dependencies": { "@effect/platform-bun": "^4.0.0", "effective-modules": "0.3.1-effect4", "jsonc-parser": "^3.3.1" }, "optionalDependencies": { "jive-abstract-library-darwin-arm64": "npm:jive-abstract-library@0.16.0-latest-darwin-arm64", "jive-abstract-library-darwin-x64": "npm:jive-abstract-library@0.16.0-latest-darwin-x64", "jive-abstract-library-linux-arm64": "npm:jive-abstract-library@0.16.0-latest-linux-arm64", "jive-abstract-library-linux-x64": "npm:jive-abstract-library@0.16.0-latest-linux-x64", "jive-abstract-library-windows-x64": "npm:jive-abstract-library@0.16.0-latest-windows-x64" }, "peerDependencies": { "effect": "^4.0.0", "typescript": "^5.9.3" }, "hasInstallScript": true, "bin": { "jive-library": "bin/jive-library" } }, "sha512-tqd0kBAegyqm7Tw28f0vx+17BiOumEcLvfJKyW/fsGBDzys8OLEVucmx6b+jHh8vBpm0sc60e3I9hb8Ug70WbA=="],
 
-    "open-empires-organization/@jive-sh/workflow-platform": ["@jive-sh/workflow-platform@1.4.1", "", { "peerDependencies": { "bpmn-js": "^18.33.1", "bpmn-moddle": "^10.3.1", "convex": "^1.51.0", "diagram-js": "^15.30.1", "effect": "^4.1.7", "elkjs": "^0.12.2", "tiny-svg": "^4.1.4" }, "optionalPeers": ["bpmn-js", "bpmn-moddle", "diagram-js", "elkjs", "tiny-svg"] }, "sha512-bNqav7Yyp/yrQRBdkHru66lke0FWkd0SGuZGfdZebgMHiekLRGNGPQQ7VJ7D83ZTB9CLa7BX7yWjDBxPy4ccFQ=="],
+    "open-empires-organization/@jive-sh/workflow-platform": ["@jive-sh/workflow-platform@1.4.2", "", { "peerDependencies": { "bpmn-js": "^18.33.1", "bpmn-moddle": "^10.3.1", "convex": "^1.51.0", "diagram-js": "^15.30.1", "effect": "^4.1.7", "elkjs": "^0.12.2", "tiny-svg": "^4.1.4" }, "optionalPeers": ["bpmn-js", "bpmn-moddle", "diagram-js", "elkjs", "tiny-svg"] }, "sha512-C+QkPanZUmeYtYwdZWcOTcJ6PxPYaUDsFpxTXtgu2AYECdrKWBfJX4frrMntgvanyS1yG9zSw7NzYTd3CKi12g=="],
 
     "open-empires-organization/@types/bun": ["@types/bun@1.4.4", "", { "dependencies": { "bun-types": "1.4.4" } }, "sha512-9wkRDXUXK124pEnAutE6n/l18j+i9GC5IAHK8TmX/2nlySETmky0OU6yL5U8pW1AoKh++AN9auDCr647BfurjQ=="],
 
