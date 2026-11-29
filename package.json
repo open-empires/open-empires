@@ -1,5 +1,22 @@
 {
   "jive": {
     "root": true
-  }
+  },
+  "private": true,
+  "workspaces": [
+    "packages/jive-abstract-agentic-workflow",
+    "packages/jive-abstract-agentic-workforce",
+    "packages/jive-abstract-organization",
+    "packages/jive-agentic-decomp-workforce",
+    "packages/jive-agentic-behave",
+    "packages/jive-agentic-build-for-the-browser",
+    "packages/jive-agentic-byte-coverage",
+    "packages/jive-agentic-decompile",
+    "packages/jive-agentic-decompile-game",
+    "packages/jive-agentic-discovery",
+    "packages/jive-agentic-fit-the-source",
+    "packages/jive-agentic-match-a-function",
+    "packages/open-empires-interfaces",
+    "packages/open-empires-organization"
+  ]
 }

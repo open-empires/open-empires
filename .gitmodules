@@ -46,3 +46,21 @@
 [submodule "packages/open-empires-interfaces"]
 	path = packages/open-empires-interfaces
 	url = https://github.com/open-empires/open-empires-interfaces
+[submodule "packages/jive-agentic-discovery"]
+	path = packages/jive-agentic-discovery
+	url = https://github.com/open-empires/jive-agentic-discovery
+[submodule "packages/jive-agentic-decompile"]
+	path = packages/jive-agentic-decompile
+	url = https://github.com/open-empires/jive-agentic-decompile
+[submodule "packages/jive-agentic-fit-the-source"]
+	path = packages/jive-agentic-fit-the-source
+	url = https://github.com/open-empires/jive-agentic-fit-the-source
+[submodule "packages/jive-agentic-behave"]
+	path = packages/jive-agentic-behave
+	url = https://github.com/open-empires/jive-agentic-behave
+[submodule "packages/jive-agentic-byte-coverage"]
+	path = packages/jive-agentic-byte-coverage
+	url = https://github.com/open-empires/jive-agentic-byte-coverage
+[submodule "packages/jive-agentic-build-for-the-browser"]
+	path = packages/jive-agentic-build-for-the-browser
+	url = https://github.com/open-empires/jive-agentic-build-for-the-browser
