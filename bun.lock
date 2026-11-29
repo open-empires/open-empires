@@ -185,6 +185,25 @@
         "open-empires-interfaces": "workspace:*",
       },
     },
+    "packages/jive-agentic-convert-for-browser": {
+      "name": "jive-agentic-convert-for-browser",
+      "version": "0.1.0",
+      "devDependencies": {
+        "@effect/platform-bun": "^4.1.7",
+        "@jive-sh/workflow-platform": "1.4.0",
+        "@types/bun": "^1.4.5",
+        "convex": "^1.51.0",
+        "effect": "4.1.7",
+        "jive-abstract-agentic-workflow": "workspace:*",
+        "open-empires-interfaces": "workspace:*",
+        "typescript": "^5.9.3",
+      },
+      "peerDependencies": {
+        "@jive-sh/workflow-platform": "^1.4.0",
+        "effect": "^4.1.7",
+        "open-empires-interfaces": "workspace:*",
+      },
+    },
     "packages/jive-agentic-decomp-workforce": {
       "name": "jive-agentic-decomp-workforce",
       "version": "0.1.0",
@@ -197,6 +216,7 @@
         "jive-agentic-behave": "workspace:*",
         "jive-agentic-browser-replacements": "workspace:*",
         "jive-agentic-build-for-the-browser": "workspace:*",
+        "jive-agentic-convert-for-browser": "workspace:*",
         "jive-agentic-decompile": "workspace:*",
         "jive-agentic-decompile-game": "workspace:*",
         "jive-agentic-discovery": "workspace:*",
@@ -548,6 +568,7 @@
         "jive-agentic-behave": "workspace:*",
         "jive-agentic-browser-replacements": "workspace:*",
         "jive-agentic-build-for-the-browser": "workspace:*",
+        "jive-agentic-convert-for-browser": "workspace:*",
         "jive-agentic-decomp-workforce": "workspace:*",
         "jive-agentic-decompile": "workspace:*",
         "jive-agentic-discovery": "workspace:*",
@@ -810,6 +831,8 @@
     "jive-agentic-closability": ["jive-agentic-closability@workspace:packages/jive-agentic-closability"],
 
     "jive-agentic-compiler-host": ["jive-agentic-compiler-host@workspace:packages/jive-agentic-compiler-host"],
+
+    "jive-agentic-convert-for-browser": ["jive-agentic-convert-for-browser@workspace:packages/jive-agentic-convert-for-browser"],
 
     "jive-agentic-decomp-workforce": ["jive-agentic-decomp-workforce@workspace:packages/jive-agentic-decomp-workforce"],
 

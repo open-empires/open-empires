@@ -103,3 +103,6 @@
 [submodule "packages/jive-agentic-fresh-clone-check"]
 	path = packages/jive-agentic-fresh-clone-check
 	url = https://github.com/open-empires/jive-agentic-fresh-clone-check
+[submodule "packages/jive-agentic-convert-for-browser"]
+	path = packages/jive-agentic-convert-for-browser
+	url = https://github.com/open-empires/jive-agentic-convert-for-browser

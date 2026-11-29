@@ -14,6 +14,7 @@
     "packages/jive-agentic-byte-coverage",
     "packages/jive-agentic-closability",
     "packages/jive-agentic-compiler-host",
+    "packages/jive-agentic-convert-for-browser",
     "packages/jive-agentic-decompile",
     "packages/jive-agentic-decompile-game",
     "packages/jive-agentic-design-review",
