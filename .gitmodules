@@ -31,99 +31,99 @@
 [submodule "packages/jive-abstract-agentic-workflow"]
 	path = packages/jive-abstract-agentic-workflow
 	url = https://github.com/jive-sh/jive-abstract-agentic-workflow
-[submodule "packages/jive-agentic-match-a-function"]
-	path = packages/jive-agentic-match-a-function
-	url = https://github.com/open-empires/jive-agentic-match-a-function
-[submodule "packages/jive-agentic-decomp-workforce"]
-	path = packages/jive-agentic-decomp-workforce
-	url = https://github.com/open-empires/jive-agentic-decomp-workforce
+[submodule "packages/@open-empires/agentic-workflow-match-a-function"]
+	path = packages/@open-empires/agentic-workflow-match-a-function
+	url = https://github.com/open-empires/agentic-workflow-match-a-function
+[submodule "packages/@open-empires/agentic-workforce-decomp"]
+	path = packages/@open-empires/agentic-workforce-decomp
+	url = https://github.com/open-empires/agentic-workforce-decomp
 [submodule "packages/open-empires-organization"]
 	path = packages/open-empires-organization
 	url = https://github.com/open-empires/open-empires-organization
-[submodule "packages/jive-agentic-decompile-game"]
-	path = packages/jive-agentic-decompile-game
-	url = https://github.com/open-empires/jive-agentic-decompile-game
+[submodule "packages/@open-empires/agentic-workflow-decompile-game"]
+	path = packages/@open-empires/agentic-workflow-decompile-game
+	url = https://github.com/open-empires/agentic-workflow-decompile-game
 [submodule "packages/open-empires-interfaces"]
 	path = packages/open-empires-interfaces
 	url = https://github.com/open-empires/open-empires-interfaces
-[submodule "packages/jive-agentic-discovery"]
-	path = packages/jive-agentic-discovery
-	url = https://github.com/open-empires/jive-agentic-discovery
-[submodule "packages/jive-agentic-decompile"]
-	path = packages/jive-agentic-decompile
-	url = https://github.com/open-empires/jive-agentic-decompile
-[submodule "packages/jive-agentic-fit-the-source"]
-	path = packages/jive-agentic-fit-the-source
-	url = https://github.com/open-empires/jive-agentic-fit-the-source
-[submodule "packages/jive-agentic-behave"]
-	path = packages/jive-agentic-behave
-	url = https://github.com/open-empires/jive-agentic-behave
-[submodule "packages/jive-agentic-byte-coverage"]
-	path = packages/jive-agentic-byte-coverage
-	url = https://github.com/open-empires/jive-agentic-byte-coverage
-[submodule "packages/jive-agentic-build-for-the-browser"]
-	path = packages/jive-agentic-build-for-the-browser
-	url = https://github.com/open-empires/jive-agentic-build-for-the-browser
-[submodule "packages/jive-agentic-provide-windows-call"]
-	path = packages/jive-agentic-provide-windows-call
-	url = https://github.com/open-empires/jive-agentic-provide-windows-call
-[submodule "packages/jive-agentic-windows-calls"]
-	path = packages/jive-agentic-windows-calls
-	url = https://github.com/open-empires/jive-agentic-windows-calls
-[submodule "packages/jive-agentic-fix-browser-stop"]
-	path = packages/jive-agentic-fix-browser-stop
-	url = https://github.com/open-empires/jive-agentic-fix-browser-stop
-[submodule "packages/jive-agentic-compiler-host"]
-	path = packages/jive-agentic-compiler-host
-	url = https://github.com/open-empires/jive-agentic-compiler-host
-[submodule "packages/jive-agentic-design-review"]
-	path = packages/jive-agentic-design-review
-	url = https://github.com/open-empires/jive-agentic-design-review
-[submodule "packages/jive-agentic-closability"]
-	path = packages/jive-agentic-closability
-	url = https://github.com/open-empires/jive-agentic-closability
-[submodule "packages/jive-agentic-hand-written-evidence"]
-	path = packages/jive-agentic-hand-written-evidence
-	url = https://github.com/open-empires/jive-agentic-hand-written-evidence
-[submodule "packages/jive-agentic-verification-sources"]
-	path = packages/jive-agentic-verification-sources
-	url = https://github.com/open-empires/jive-agentic-verification-sources
-[submodule "packages/jive-agentic-browser-replacements"]
-	path = packages/jive-agentic-browser-replacements
-	url = https://github.com/open-empires/jive-agentic-browser-replacements
-[submodule "packages/jive-agentic-install-inputs"]
-	path = packages/jive-agentic-install-inputs
-	url = https://github.com/open-empires/jive-agentic-install-inputs
-[submodule "packages/jive-agentic-publish-inputs"]
-	path = packages/jive-agentic-publish-inputs
-	url = https://github.com/open-empires/jive-agentic-publish-inputs
-[submodule "packages/jive-agentic-request-checks"]
-	path = packages/jive-agentic-request-checks
-	url = https://github.com/open-empires/jive-agentic-request-checks
-[submodule "packages/jive-agentic-fresh-clone-check"]
-	path = packages/jive-agentic-fresh-clone-check
-	url = https://github.com/open-empires/jive-agentic-fresh-clone-check
-[submodule "packages/jive-agentic-convert-for-browser"]
-	path = packages/jive-agentic-convert-for-browser
-	url = https://github.com/open-empires/jive-agentic-convert-for-browser
-[submodule "packages/jive-agentic-browser-run"]
-	path = packages/jive-agentic-browser-run
-	url = https://github.com/open-empires/jive-agentic-browser-run
-[submodule "packages/jive-agentic-build-and-link"]
-	path = packages/jive-agentic-build-and-link
-	url = https://github.com/open-empires/jive-agentic-build-and-link
-[submodule "packages/jive-agentic-composition-proof"]
-	path = packages/jive-agentic-composition-proof
-	url = https://github.com/open-empires/jive-agentic-composition-proof
-[submodule "packages/jive-agentic-conversion-check"]
-	path = packages/jive-agentic-conversion-check
-	url = https://github.com/open-empires/jive-agentic-conversion-check
-[submodule "packages/jive-agentic-full-byte-check"]
-	path = packages/jive-agentic-full-byte-check
-	url = https://github.com/open-empires/jive-agentic-full-byte-check
-[submodule "packages/jive-agentic-recheck-replacements"]
-	path = packages/jive-agentic-recheck-replacements
-	url = https://github.com/open-empires/jive-agentic-recheck-replacements
-[submodule "packages/jive-agentic-repair-names"]
-	path = packages/jive-agentic-repair-names
-	url = https://github.com/open-empires/jive-agentic-repair-names
+[submodule "packages/@open-empires/agentic-workflow-discovery"]
+	path = packages/@open-empires/agentic-workflow-discovery
+	url = https://github.com/open-empires/agentic-workflow-discovery
+[submodule "packages/@open-empires/agentic-workflow-decompile"]
+	path = packages/@open-empires/agentic-workflow-decompile
+	url = https://github.com/open-empires/agentic-workflow-decompile
+[submodule "packages/@open-empires/agentic-workflow-fit-the-source"]
+	path = packages/@open-empires/agentic-workflow-fit-the-source
+	url = https://github.com/open-empires/agentic-workflow-fit-the-source
+[submodule "packages/@open-empires/agentic-workflow-behave"]
+	path = packages/@open-empires/agentic-workflow-behave
+	url = https://github.com/open-empires/agentic-workflow-behave
+[submodule "packages/@open-empires/agentic-workflow-byte-coverage"]
+	path = packages/@open-empires/agentic-workflow-byte-coverage
+	url = https://github.com/open-empires/agentic-workflow-byte-coverage
+[submodule "packages/@open-empires/agentic-workflow-build-for-the-browser"]
+	path = packages/@open-empires/agentic-workflow-build-for-the-browser
+	url = https://github.com/open-empires/agentic-workflow-build-for-the-browser
+[submodule "packages/@open-empires/agentic-workflow-provide-windows-call"]
+	path = packages/@open-empires/agentic-workflow-provide-windows-call
+	url = https://github.com/open-empires/agentic-workflow-provide-windows-call
+[submodule "packages/@open-empires/agentic-workflow-windows-calls"]
+	path = packages/@open-empires/agentic-workflow-windows-calls
+	url = https://github.com/open-empires/agentic-workflow-windows-calls
+[submodule "packages/@open-empires/agentic-workflow-fix-browser-stop"]
+	path = packages/@open-empires/agentic-workflow-fix-browser-stop
+	url = https://github.com/open-empires/agentic-workflow-fix-browser-stop
+[submodule "packages/@open-empires/agentic-workflow-compiler-host"]
+	path = packages/@open-empires/agentic-workflow-compiler-host
+	url = https://github.com/open-empires/agentic-workflow-compiler-host
+[submodule "packages/@open-empires/agentic-workflow-design-review"]
+	path = packages/@open-empires/agentic-workflow-design-review
+	url = https://github.com/open-empires/agentic-workflow-design-review
+[submodule "packages/@open-empires/agentic-workflow-closability"]
+	path = packages/@open-empires/agentic-workflow-closability
+	url = https://github.com/open-empires/agentic-workflow-closability
+[submodule "packages/@open-empires/agentic-workflow-hand-written-evidence"]
+	path = packages/@open-empires/agentic-workflow-hand-written-evidence
+	url = https://github.com/open-empires/agentic-workflow-hand-written-evidence
+[submodule "packages/@open-empires/agentic-workflow-verification-sources"]
+	path = packages/@open-empires/agentic-workflow-verification-sources
+	url = https://github.com/open-empires/agentic-workflow-verification-sources
+[submodule "packages/@open-empires/agentic-workflow-browser-replacements"]
+	path = packages/@open-empires/agentic-workflow-browser-replacements
+	url = https://github.com/open-empires/agentic-workflow-browser-replacements
+[submodule "packages/@open-empires/agentic-workflow-install-inputs"]
+	path = packages/@open-empires/agentic-workflow-install-inputs
+	url = https://github.com/open-empires/agentic-workflow-install-inputs
+[submodule "packages/@open-empires/agentic-workflow-publish-inputs"]
+	path = packages/@open-empires/agentic-workflow-publish-inputs
+	url = https://github.com/open-empires/agentic-workflow-publish-inputs
+[submodule "packages/@open-empires/agentic-workflow-request-checks"]
+	path = packages/@open-empires/agentic-workflow-request-checks
+	url = https://github.com/open-empires/agentic-workflow-request-checks
+[submodule "packages/@open-empires/agentic-workflow-fresh-clone-check"]
+	path = packages/@open-empires/agentic-workflow-fresh-clone-check
+	url = https://github.com/open-empires/agentic-workflow-fresh-clone-check
+[submodule "packages/@open-empires/agentic-workflow-convert-for-browser"]
+	path = packages/@open-empires/agentic-workflow-convert-for-browser
+	url = https://github.com/open-empires/agentic-workflow-convert-for-browser
+[submodule "packages/@open-empires/agentic-workflow-browser-run"]
+	path = packages/@open-empires/agentic-workflow-browser-run
+	url = https://github.com/open-empires/agentic-workflow-browser-run
+[submodule "packages/@open-empires/agentic-workflow-build-and-link"]
+	path = packages/@open-empires/agentic-workflow-build-and-link
+	url = https://github.com/open-empires/agentic-workflow-build-and-link
+[submodule "packages/@open-empires/agentic-workflow-composition-proof"]
+	path = packages/@open-empires/agentic-workflow-composition-proof
+	url = https://github.com/open-empires/agentic-workflow-composition-proof
+[submodule "packages/@open-empires/agentic-workflow-conversion-check"]
+	path = packages/@open-empires/agentic-workflow-conversion-check
+	url = https://github.com/open-empires/agentic-workflow-conversion-check
+[submodule "packages/@open-empires/agentic-workflow-full-byte-check"]
+	path = packages/@open-empires/agentic-workflow-full-byte-check
+	url = https://github.com/open-empires/agentic-workflow-full-byte-check
+[submodule "packages/@open-empires/agentic-workflow-recheck-replacements"]
+	path = packages/@open-empires/agentic-workflow-recheck-replacements
+	url = https://github.com/open-empires/agentic-workflow-recheck-replacements
+[submodule "packages/@open-empires/agentic-workflow-repair-names"]
+	path = packages/@open-empires/agentic-workflow-repair-names
+	url = https://github.com/open-empires/agentic-workflow-repair-names
